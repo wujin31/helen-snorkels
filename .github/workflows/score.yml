@@ -24,7 +24,7 @@ jobs:
     timeout-minutes: 15
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy-retry.outputs.page_url }}
     env:
       SNORKEL_CONTACT: ${{ vars.SNORKEL_CONTACT }}
       # The archive, for falling back to the archiver's latest CDIP snapshots
@@ -85,8 +85,18 @@ jobs:
         if: steps.pages.outputs.enabled == 'true'
         with:
           path: web/dist
+      # deploy-pages sometimes looks for the artifact a split second after the
+      # upload and gets "No artifacts named github-pages" (about 1 run in 6).
+      # The upload is fine; give it a moment to register and try once more.
       - id: deploy
         if: steps.pages.outputs.enabled == 'true'
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      - name: Wait for the Pages artifact to register
+        if: steps.pages.outputs.enabled == 'true' && steps.deploy.outcome == 'failure'
+        run: sleep 20
+      - id: deploy-retry
+        if: steps.pages.outputs.enabled == 'true' && steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v4
 
       - name: Keep the pacemaker running
