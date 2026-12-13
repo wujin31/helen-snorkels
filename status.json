@@ -1,8 +1,8 @@
 {
  "version": 1,
- "generated_at": "2026-12-13T15:02:31.409785Z",
+ "generated_at": "2026-12-13T16:02:42.733961Z",
  "timezone": "America/Los_Angeles",
- "summary": "Maybe Marine Room 8:00–9:30 am. La Jolla Cove: county water-quality advisory at La Jolla Cove.",
+ "summary": "Maybe Marine Room 2:00–3:30 pm. La Jolla Cove: county water-quality advisory at La Jolla Cove.",
  "best_bet": "marine-room",
  "spots": [
   {
@@ -14,13 +14,13 @@
    "verdict": "maybe",
    "confidence": "low",
    "vis_ft": [
-    16,
-    34
+    17,
+    35
    ],
-   "reason": "~16–34 ft vis, 1.3 ft NW swell at 8 s, incoming tide, ~8 kt wind · NWS high rip current risk",
+   "reason": "~17–35 ft vis, 1.3 ft NW swell at 7 s, ~7 kt wind · NWS high rip current risk",
    "window": {
-    "start": "2026-12-13T16:00:00Z",
-    "end": "2026-12-13T17:30:00Z"
+    "start": "2026-12-13T22:00:00Z",
+    "end": "2026-12-13T23:30:00Z"
    },
    "window_day": "today",
    "gates": [],
@@ -51,154 +51,140 @@
     {
      "label": "Plankton",
      "effect": "+",
-     "detail": "chlorophyll 0.0 µg/L at the pier"
+     "detail": "chlorophyll 0.2 µg/L at the pier"
     },
     {
      "label": "Model vs sensor",
      "effect": "+",
-     "detail": "wave proxy ~25 ft vs pier sensor ~25 ft (agree)"
+     "detail": "wave proxy ~26 ft vs pier sensor ~27 ft (agree)"
     },
     {
      "label": "Turbidity",
      "effect": "+",
-     "detail": "0.3 NTU at Scripps Pier (~25 ft)"
+     "detail": "0.3 NTU at Scripps Pier (~27 ft)"
     },
     {
      "label": "Tide",
-     "effect": "+",
-     "detail": "Incoming during the window"
+     "effect": "-",
+     "detail": "Outgoing during the window"
     },
     {
      "label": "Wind",
      "effect": "~",
-     "detail": "~8 kt"
+     "detail": "~7 kt"
     }
    ],
    "conditions": {
     "hs_ft": 1.3,
-    "tp_s": 8.163265228271484,
-    "swell_dir_deg": 294.395263671875,
+    "tp_s": 7.142857074737549,
+    "swell_dir_deg": 292.6595764160156,
     "wave_source": "mop",
-    "orbital_ms": 0.355,
-    "wind_kt": 0.6,
-    "gust_kt": 2.9,
-    "wind_dir_deg": 116.0,
+    "orbital_ms": 0.352,
+    "wind_kt": 0.4,
+    "gust_kt": 2.1,
+    "wind_dir_deg": 120.0,
     "wind_onshore": false,
-    "tide_ft": 3.6,
+    "tide_ft": 4.2,
     "tide_trend": "incoming"
    },
    "hourly": [
     {
-     "time": "2026-12-13T15:30:00Z",
-     "score": -0.185,
-     "tide_ft": 4.01,
-     "tide_trend": "incoming",
-     "wind_kt": 7.7
-    },
-    {
-     "time": "2026-12-13T16:00:00Z",
-     "score": -0.185,
-     "tide_ft": 4.3,
-     "tide_trend": "incoming",
-     "wind_kt": 7.7
-    },
-    {
      "time": "2026-12-13T16:30:00Z",
-     "score": -0.097,
+     "score": -2.203,
      "tide_ft": 4.56,
      "tide_trend": "incoming",
-     "wind_kt": 7.4
+     "wind_kt": 12.7
     },
     {
      "time": "2026-12-13T17:00:00Z",
-     "score": -0.097,
+     "score": -2.203,
      "tide_ft": 4.78,
      "tide_trend": "incoming",
-     "wind_kt": 7.4
+     "wind_kt": 12.7
     },
     {
      "time": "2026-12-13T17:30:00Z",
-     "score": -0.763,
+     "score": -1.328,
      "tide_ft": 4.94,
      "tide_trend": "incoming",
-     "wind_kt": 9.4
+     "wind_kt": 10.8
     },
     {
      "time": "2026-12-13T18:00:00Z",
-     "score": -1.263,
+     "score": -1.828,
      "tide_ft": 5.02,
      "tide_trend": "slack",
-     "wind_kt": 9.4
+     "wind_kt": 10.8
     },
     {
      "time": "2026-12-13T18:30:00Z",
-     "score": -1.536,
+     "score": -1.623,
      "tide_ft": 5.02,
      "tide_trend": "slack",
-     "wind_kt": 10.1
+     "wind_kt": 10.3
     },
     {
      "time": "2026-12-13T19:00:00Z",
-     "score": -2.536,
+     "score": -2.623,
      "tide_ft": 4.93,
      "tide_trend": "outgoing",
-     "wind_kt": 10.1
+     "wind_kt": 10.3
     },
     {
      "time": "2026-12-13T19:30:00Z",
-     "score": -1.77,
+     "score": -2.435,
      "tide_ft": 4.74,
      "tide_trend": "outgoing",
-     "wind_kt": 8.0
+     "wind_kt": 9.8
     },
     {
      "time": "2026-12-13T20:00:00Z",
-     "score": -1.77,
+     "score": -2.435,
      "tide_ft": 4.47,
      "tide_trend": "outgoing",
-     "wind_kt": 8.0
+     "wind_kt": 9.8
     },
     {
      "time": "2026-12-13T20:30:00Z",
-     "score": -1.394,
+     "score": -1.609,
      "tide_ft": 4.11,
      "tide_trend": "outgoing",
-     "wind_kt": 6.7
+     "wind_kt": 7.4
     },
     {
      "time": "2026-12-13T21:00:00Z",
-     "score": -1.394,
+     "score": -1.609,
      "tide_ft": 3.68,
      "tide_trend": "outgoing",
-     "wind_kt": 6.7
+     "wind_kt": 7.4
     },
     {
      "time": "2026-12-13T21:30:00Z",
-     "score": -1.859,
+     "score": -1.436,
      "tide_ft": 3.21,
      "tide_trend": "outgoing",
-     "wind_kt": 8.2
+     "wind_kt": 6.8
     },
     {
      "time": "2026-12-13T22:00:00Z",
-     "score": -1.859,
+     "score": -1.436,
      "tide_ft": 2.7,
      "tide_trend": "outgoing",
-     "wind_kt": 8.2
+     "wind_kt": 6.8
     },
     {
      "time": "2026-12-13T22:30:00Z",
-     "score": -2.3,
+     "score": -1.279,
      "tide_ft": 2.19,
      "tide_trend": "outgoing",
-     "wind_kt": 9.5
+     "wind_kt": 6.2
     },
     {
      "time": "2026-12-13T23:00:00Z",
-     "score": -2.3,
+     "score": -1.279,
      "tide_ft": 1.69,
      "tide_trend": "outgoing",
-     "wind_kt": 9.5
+     "wind_kt": 6.2
     }
    ],
    "shore_normal_deg": 305.0
@@ -212,13 +198,13 @@
    "verdict": "maybe",
    "confidence": "low",
    "vis_ft": [
-    19,
-    39
+    20,
+    40
    ],
-   "reason": "~19–39 ft vis, 1.3 ft W swell at 7 s, incoming tide, ~8 kt wind · NWS high rip current risk",
+   "reason": "~20–40 ft vis, 1.3 ft W swell at 7 s, ~7 kt wind · NWS high rip current risk",
    "window": {
-    "start": "2026-12-13T16:00:00Z",
-    "end": "2026-12-13T17:30:00Z"
+    "start": "2026-12-13T22:00:00Z",
+    "end": "2026-12-13T23:30:00Z"
    },
    "window_day": "today",
    "gates": [],
@@ -249,154 +235,140 @@
     {
      "label": "Plankton",
      "effect": "+",
-     "detail": "chlorophyll 0.0 µg/L at the pier"
+     "detail": "chlorophyll 0.2 µg/L at the pier"
     },
     {
      "label": "Model vs sensor",
      "effect": "+",
-     "detail": "wave proxy ~35 ft vs pier sensor ~25 ft (agree)"
+     "detail": "wave proxy ~35 ft vs pier sensor ~27 ft (agree)"
     },
     {
      "label": "Turbidity",
      "effect": "+",
-     "detail": "0.3 NTU at Scripps Pier (~25 ft)"
+     "detail": "0.3 NTU at Scripps Pier (~27 ft)"
     },
     {
      "label": "Tide",
-     "effect": "+",
-     "detail": "Incoming during the window"
+     "effect": "-",
+     "detail": "Outgoing during the window"
     },
     {
      "label": "Wind",
      "effect": "~",
-     "detail": "~8 kt"
+     "detail": "~7 kt"
     }
    ],
    "conditions": {
     "hs_ft": 1.3,
     "tp_s": 7.142857074737549,
-    "swell_dir_deg": 280.4642028808594,
+    "swell_dir_deg": 280.1599426269531,
     "wave_source": "mop",
-    "orbital_ms": 0.251,
-    "wind_kt": 0.6,
-    "gust_kt": 2.9,
-    "wind_dir_deg": 116.0,
+    "orbital_ms": 0.249,
+    "wind_kt": 0.4,
+    "gust_kt": 2.1,
+    "wind_dir_deg": 120.0,
     "wind_onshore": false,
-    "tide_ft": 3.6,
+    "tide_ft": 4.2,
     "tide_trend": "incoming"
    },
    "hourly": [
     {
-     "time": "2026-12-13T15:30:00Z",
-     "score": -0.185,
-     "tide_ft": 4.01,
-     "tide_trend": "incoming",
-     "wind_kt": 7.7
-    },
-    {
-     "time": "2026-12-13T16:00:00Z",
-     "score": -0.185,
-     "tide_ft": 4.3,
-     "tide_trend": "incoming",
-     "wind_kt": 7.7
-    },
-    {
      "time": "2026-12-13T16:30:00Z",
-     "score": -0.097,
+     "score": -2.203,
      "tide_ft": 4.56,
      "tide_trend": "incoming",
-     "wind_kt": 7.4
+     "wind_kt": 12.7
     },
     {
      "time": "2026-12-13T17:00:00Z",
-     "score": -0.097,
+     "score": -2.203,
      "tide_ft": 4.78,
      "tide_trend": "incoming",
-     "wind_kt": 7.4
+     "wind_kt": 12.7
     },
     {
      "time": "2026-12-13T17:30:00Z",
-     "score": -0.763,
+     "score": -1.328,
      "tide_ft": 4.94,
      "tide_trend": "incoming",
-     "wind_kt": 9.4
+     "wind_kt": 10.8
     },
     {
      "time": "2026-12-13T18:00:00Z",
-     "score": -1.263,
+     "score": -1.828,
      "tide_ft": 5.02,
      "tide_trend": "slack",
-     "wind_kt": 9.4
+     "wind_kt": 10.8
     },
     {
      "time": "2026-12-13T18:30:00Z",
-     "score": -1.536,
+     "score": -1.623,
      "tide_ft": 5.02,
      "tide_trend": "slack",
-     "wind_kt": 10.1
+     "wind_kt": 10.3
     },
     {
      "time": "2026-12-13T19:00:00Z",
-     "score": -2.536,
+     "score": -2.623,
      "tide_ft": 4.93,
      "tide_trend": "outgoing",
-     "wind_kt": 10.1
+     "wind_kt": 10.3
     },
     {
      "time": "2026-12-13T19:30:00Z",
-     "score": -1.77,
+     "score": -2.435,
      "tide_ft": 4.74,
      "tide_trend": "outgoing",
-     "wind_kt": 8.0
+     "wind_kt": 9.8
     },
     {
      "time": "2026-12-13T20:00:00Z",
-     "score": -1.77,
+     "score": -2.435,
      "tide_ft": 4.47,
      "tide_trend": "outgoing",
-     "wind_kt": 8.0
+     "wind_kt": 9.8
     },
     {
      "time": "2026-12-13T20:30:00Z",
-     "score": -1.394,
+     "score": -1.609,
      "tide_ft": 4.11,
      "tide_trend": "outgoing",
-     "wind_kt": 6.7
+     "wind_kt": 7.4
     },
     {
      "time": "2026-12-13T21:00:00Z",
-     "score": -1.394,
+     "score": -1.609,
      "tide_ft": 3.68,
      "tide_trend": "outgoing",
-     "wind_kt": 6.7
+     "wind_kt": 7.4
     },
     {
      "time": "2026-12-13T21:30:00Z",
-     "score": -1.859,
+     "score": -1.436,
      "tide_ft": 3.21,
      "tide_trend": "outgoing",
-     "wind_kt": 8.2
+     "wind_kt": 6.8
     },
     {
      "time": "2026-12-13T22:00:00Z",
-     "score": -1.859,
+     "score": -1.436,
      "tide_ft": 2.7,
      "tide_trend": "outgoing",
-     "wind_kt": 8.2
+     "wind_kt": 6.8
     },
     {
      "time": "2026-12-13T22:30:00Z",
-     "score": -2.3,
+     "score": -1.279,
      "tide_ft": 2.19,
      "tide_trend": "outgoing",
-     "wind_kt": 9.5
+     "wind_kt": 6.2
     },
     {
      "time": "2026-12-13T23:00:00Z",
-     "score": -2.3,
+     "score": -1.279,
      "tide_ft": 1.69,
      "tide_trend": "outgoing",
-     "wind_kt": 9.5
+     "wind_kt": 6.2
     }
    ],
    "shore_normal_deg": 300.0
@@ -415,8 +387,8 @@
    ],
    "reason": "~10–15 ft vis, <1 ft W swell at 13 s, incoming tide, ~7 kt wind · NWS high rip current risk",
    "window": {
-    "start": "2026-12-13T15:30:00Z",
-    "end": "2026-12-13T17:00:00Z"
+    "start": "2026-12-13T16:30:00Z",
+    "end": "2026-12-13T18:00:00Z"
    },
    "window_day": "today",
    "gates": [],
@@ -452,7 +424,7 @@
     {
      "label": "Plankton",
      "effect": "+",
-     "detail": "chlorophyll 0.0 µg/L at the pier"
+     "detail": "chlorophyll 0.2 µg/L at the pier"
     },
     {
      "label": "Bay water",
@@ -473,128 +445,114 @@
    "conditions": {
     "hs_ft": 0.7,
     "tp_s": 13.333333015441895,
-    "swell_dir_deg": 275.68353271484375,
+    "swell_dir_deg": 275.268310546875,
     "wave_source": "mop",
-    "orbital_ms": 0.213,
-    "wind_kt": 0.6,
-    "gust_kt": 2.9,
-    "wind_dir_deg": 116.0,
-    "wind_onshore": false,
-    "tide_ft": 3.6,
+    "orbital_ms": 0.212,
+    "wind_kt": 0.4,
+    "gust_kt": 2.1,
+    "wind_dir_deg": 120.0,
+    "wind_onshore": true,
+    "tide_ft": 4.2,
     "tide_trend": "incoming"
    },
    "hourly": [
     {
-     "time": "2026-12-13T15:30:00Z",
-     "score": 0.991,
-     "tide_ft": 4.01,
-     "tide_trend": "incoming",
-     "wind_kt": 0.8
-    },
-    {
-     "time": "2026-12-13T16:00:00Z",
-     "score": 0.991,
-     "tide_ft": 4.3,
-     "tide_trend": "incoming",
-     "wind_kt": 0.8
-    },
-    {
      "time": "2026-12-13T16:30:00Z",
-     "score": 0.312,
+     "score": 0.574,
      "tide_ft": 4.56,
      "tide_trend": "incoming",
-     "wind_kt": 7.0
+     "wind_kt": 5.5
     },
     {
      "time": "2026-12-13T17:00:00Z",
-     "score": 0.312,
+     "score": 0.574,
      "tide_ft": 4.78,
      "tide_trend": "incoming",
-     "wind_kt": 7.0
+     "wind_kt": 5.5
     },
     {
      "time": "2026-12-13T17:30:00Z",
-     "score": 0.092,
+     "score": 0.282,
      "tide_ft": 4.94,
      "tide_trend": "incoming",
-     "wind_kt": 8.1
+     "wind_kt": 7.2
     },
     {
      "time": "2026-12-13T18:00:00Z",
-     "score": -0.408,
+     "score": -0.218,
      "tide_ft": 5.02,
      "tide_trend": "slack",
-     "wind_kt": 8.1
+     "wind_kt": 7.2
     },
     {
      "time": "2026-12-13T18:30:00Z",
-     "score": -0.985,
+     "score": -0.93,
      "tide_ft": 5.02,
      "tide_trend": "slack",
-     "wind_kt": 10.3
+     "wind_kt": 10.1
     },
     {
      "time": "2026-12-13T19:00:00Z",
-     "score": -1.985,
+     "score": -1.93,
      "tide_ft": 4.93,
      "tide_trend": "outgoing",
-     "wind_kt": 10.3
+     "wind_kt": 10.1
     },
     {
      "time": "2026-12-13T19:30:00Z",
-     "score": -1.635,
+     "score": -2.013,
      "tide_ft": 4.74,
      "tide_trend": "outgoing",
-     "wind_kt": 9.0
+     "wind_kt": 10.4
     },
     {
      "time": "2026-12-13T20:00:00Z",
-     "score": -1.635,
+     "score": -2.013,
      "tide_ft": 4.47,
      "tide_trend": "outgoing",
-     "wind_kt": 9.0
+     "wind_kt": 10.4
     },
     {
      "time": "2026-12-13T20:30:00Z",
-     "score": -1.502,
+     "score": -1.903,
      "tide_ft": 4.11,
      "tide_trend": "outgoing",
-     "wind_kt": 8.5
+     "wind_kt": 10.0
     },
     {
      "time": "2026-12-13T21:00:00Z",
-     "score": -1.502,
+     "score": -1.903,
      "tide_ft": 3.68,
      "tide_trend": "outgoing",
-     "wind_kt": 8.5
+     "wind_kt": 10.0
     },
     {
      "time": "2026-12-13T21:30:00Z",
-     "score": -1.684,
+     "score": -1.553,
      "tide_ft": 3.21,
      "tide_trend": "outgoing",
-     "wind_kt": 9.2
+     "wind_kt": 8.7
     },
     {
      "time": "2026-12-13T22:00:00Z",
-     "score": -1.684,
+     "score": -1.553,
      "tide_ft": 2.7,
      "tide_trend": "outgoing",
-     "wind_kt": 9.2
+     "wind_kt": 8.7
     },
     {
      "time": "2026-12-13T22:30:00Z",
-     "score": -1.781,
+     "score": -1.306,
      "tide_ft": 2.19,
      "tide_trend": "outgoing",
-     "wind_kt": 9.6
+     "wind_kt": 7.6
     },
     {
      "time": "2026-12-13T23:00:00Z",
-     "score": -1.781,
+     "score": -1.306,
      "tide_ft": 1.69,
      "tide_trend": "outgoing",
-     "wind_kt": 9.6
+     "wind_kt": 7.6
     }
    ],
    "shore_normal_deg": 180.0
@@ -608,8 +566,8 @@
    "verdict": "no",
    "confidence": "high",
    "vis_ft": [
-    8,
-    17
+    9,
+    18
    ],
    "reason": "County water-quality advisory at La Jolla Cove",
    "window": null,
@@ -635,159 +593,145 @@
     {
      "label": "Swell",
      "effect": "-",
-     "detail": "near-bottom motion 0.75 m/s"
+     "detail": "near-bottom motion 0.74 m/s"
     },
     {
      "label": "Plankton",
      "effect": "+",
-     "detail": "chlorophyll 0.0 µg/L at the pier"
+     "detail": "chlorophyll 0.2 µg/L at the pier"
     },
     {
      "label": "Model vs sensor",
      "effect": "~",
-     "detail": "wave proxy ~7 ft vs pier sensor ~25 ft (differ)"
+     "detail": "wave proxy ~7 ft vs pier sensor ~27 ft (differ)"
     },
     {
      "label": "Turbidity",
      "effect": "+",
-     "detail": "0.3 NTU at Scripps Pier (~25 ft)"
+     "detail": "0.3 NTU at Scripps Pier (~27 ft)"
     },
     {
      "label": "Tide",
-     "effect": "+",
-     "detail": "Incoming during the window"
+     "effect": "-",
+     "detail": "Outgoing during the window"
     },
     {
      "label": "Wind",
      "effect": "~",
-     "detail": "~8 kt"
+     "detail": "~7 kt"
     }
    ],
    "conditions": {
-    "hs_ft": 3.3,
+    "hs_ft": 3.4,
     "tp_s": 12.30012321472168,
-    "swell_dir_deg": 330.1944580078125,
+    "swell_dir_deg": 330.1507873535156,
     "wave_source": "mop",
-    "orbital_ms": 0.747,
-    "wind_kt": 0.6,
-    "gust_kt": 2.9,
-    "wind_dir_deg": 116.0,
+    "orbital_ms": 0.744,
+    "wind_kt": 0.4,
+    "gust_kt": 2.1,
+    "wind_dir_deg": 120.0,
     "wind_onshore": false,
-    "tide_ft": 3.6,
+    "tide_ft": 4.2,
     "tide_trend": "incoming"
    },
    "hourly": [
     {
-     "time": "2026-12-13T15:30:00Z",
-     "score": -0.185,
-     "tide_ft": 4.01,
-     "tide_trend": "incoming",
-     "wind_kt": 7.7
-    },
-    {
-     "time": "2026-12-13T16:00:00Z",
-     "score": -0.185,
-     "tide_ft": 4.3,
-     "tide_trend": "incoming",
-     "wind_kt": 7.7
-    },
-    {
      "time": "2026-12-13T16:30:00Z",
-     "score": -0.097,
+     "score": -2.203,
      "tide_ft": 4.56,
      "tide_trend": "incoming",
-     "wind_kt": 7.4
+     "wind_kt": 12.7
     },
     {
      "time": "2026-12-13T17:00:00Z",
-     "score": -0.097,
+     "score": -2.203,
      "tide_ft": 4.78,
      "tide_trend": "incoming",
-     "wind_kt": 7.4
+     "wind_kt": 12.7
     },
     {
      "time": "2026-12-13T17:30:00Z",
-     "score": -0.763,
+     "score": -1.328,
      "tide_ft": 4.94,
      "tide_trend": "incoming",
-     "wind_kt": 9.4
+     "wind_kt": 10.8
     },
     {
      "time": "2026-12-13T18:00:00Z",
-     "score": -1.263,
+     "score": -1.828,
      "tide_ft": 5.02,
      "tide_trend": "slack",
-     "wind_kt": 9.4
+     "wind_kt": 10.8
     },
     {
      "time": "2026-12-13T18:30:00Z",
-     "score": -1.536,
+     "score": -1.623,
      "tide_ft": 5.02,
      "tide_trend": "slack",
-     "wind_kt": 10.1
+     "wind_kt": 10.3
     },
     {
      "time": "2026-12-13T19:00:00Z",
-     "score": -2.536,
+     "score": -2.623,
      "tide_ft": 4.93,
      "tide_trend": "outgoing",
-     "wind_kt": 10.1
+     "wind_kt": 10.3
     },
     {
      "time": "2026-12-13T19:30:00Z",
-     "score": -1.77,
+     "score": -2.435,
      "tide_ft": 4.74,
      "tide_trend": "outgoing",
-     "wind_kt": 8.0
+     "wind_kt": 9.8
     },
     {
      "time": "2026-12-13T20:00:00Z",
-     "score": -1.77,
+     "score": -2.435,
      "tide_ft": 4.47,
      "tide_trend": "outgoing",
-     "wind_kt": 8.0
+     "wind_kt": 9.8
     },
     {
      "time": "2026-12-13T20:30:00Z",
-     "score": -1.394,
+     "score": -1.609,
      "tide_ft": 4.11,
      "tide_trend": "outgoing",
-     "wind_kt": 6.7
+     "wind_kt": 7.4
     },
     {
      "time": "2026-12-13T21:00:00Z",
-     "score": -1.394,
+     "score": -1.609,
      "tide_ft": 3.68,
      "tide_trend": "outgoing",
-     "wind_kt": 6.7
+     "wind_kt": 7.4
     },
     {
      "time": "2026-12-13T21:30:00Z",
-     "score": -1.859,
+     "score": -1.436,
      "tide_ft": 3.21,
      "tide_trend": "outgoing",
-     "wind_kt": 8.2
+     "wind_kt": 6.8
     },
     {
      "time": "2026-12-13T22:00:00Z",
-     "score": -1.859,
+     "score": -1.436,
      "tide_ft": 2.7,
      "tide_trend": "outgoing",
-     "wind_kt": 8.2
+     "wind_kt": 6.8
     },
     {
      "time": "2026-12-13T22:30:00Z",
-     "score": -2.3,
+     "score": -1.279,
      "tide_ft": 2.19,
      "tide_trend": "outgoing",
-     "wind_kt": 9.5
+     "wind_kt": 6.2
     },
     {
      "time": "2026-12-13T23:00:00Z",
-     "score": -2.3,
+     "score": -1.279,
      "tide_ft": 1.69,
      "tide_trend": "outgoing",
-     "wind_kt": 9.5
+     "wind_kt": 6.2
     }
    ],
    "shore_normal_deg": 15.0
@@ -802,7 +746,7 @@
    "confidence": "high",
    "vis_ft": [
     7,
-    14
+    15
    ],
    "reason": "Waves ~3 ft, over 2 ft",
    "window": null,
@@ -832,159 +776,145 @@
     {
      "label": "Swell",
      "effect": "-",
-     "detail": "near-bottom motion 0.90 m/s"
+     "detail": "near-bottom motion 0.89 m/s"
     },
     {
      "label": "Plankton",
      "effect": "+",
-     "detail": "chlorophyll 0.0 µg/L at the pier"
+     "detail": "chlorophyll 0.2 µg/L at the pier"
     },
     {
      "label": "Model vs sensor",
      "effect": "~",
-     "detail": "wave proxy ~5 ft vs pier sensor ~25 ft (differ)"
+     "detail": "wave proxy ~5 ft vs pier sensor ~27 ft (differ)"
     },
     {
      "label": "Turbidity",
      "effect": "+",
-     "detail": "0.3 NTU at Scripps Pier (~25 ft)"
+     "detail": "0.3 NTU at Scripps Pier (~27 ft)"
     },
     {
      "label": "Tide",
-     "effect": "+",
-     "detail": "Incoming during the window"
+     "effect": "-",
+     "detail": "Outgoing during the window"
     },
     {
      "label": "Wind",
      "effect": "~",
-     "detail": "~8 kt"
+     "detail": "~7 kt"
     }
    ],
    "conditions": {
     "hs_ft": 3.3,
     "tp_s": 14.285714149475098,
-    "swell_dir_deg": 320.74639892578125,
+    "swell_dir_deg": 321.3957214355469,
     "wave_source": "mop",
-    "orbital_ms": 0.897,
-    "wind_kt": 0.6,
-    "gust_kt": 2.9,
-    "wind_dir_deg": 116.0,
+    "orbital_ms": 0.891,
+    "wind_kt": 0.4,
+    "gust_kt": 2.1,
+    "wind_dir_deg": 120.0,
     "wind_onshore": false,
-    "tide_ft": 3.6,
+    "tide_ft": 4.2,
     "tide_trend": "incoming"
    },
    "hourly": [
     {
-     "time": "2026-12-13T15:30:00Z",
-     "score": -0.185,
-     "tide_ft": 4.01,
-     "tide_trend": "incoming",
-     "wind_kt": 7.7
-    },
-    {
-     "time": "2026-12-13T16:00:00Z",
-     "score": -0.185,
-     "tide_ft": 4.3,
-     "tide_trend": "incoming",
-     "wind_kt": 7.7
-    },
-    {
      "time": "2026-12-13T16:30:00Z",
-     "score": -0.097,
+     "score": -2.203,
      "tide_ft": 4.56,
      "tide_trend": "incoming",
-     "wind_kt": 7.4
+     "wind_kt": 12.7
     },
     {
      "time": "2026-12-13T17:00:00Z",
-     "score": -0.097,
+     "score": -2.203,
      "tide_ft": 4.78,
      "tide_trend": "incoming",
-     "wind_kt": 7.4
+     "wind_kt": 12.7
     },
     {
      "time": "2026-12-13T17:30:00Z",
-     "score": -0.763,
+     "score": -1.328,
      "tide_ft": 4.94,
      "tide_trend": "incoming",
-     "wind_kt": 9.4
+     "wind_kt": 10.8
     },
     {
      "time": "2026-12-13T18:00:00Z",
-     "score": -1.263,
+     "score": -1.828,
      "tide_ft": 5.02,
      "tide_trend": "slack",
-     "wind_kt": 9.4
+     "wind_kt": 10.8
     },
     {
      "time": "2026-12-13T18:30:00Z",
-     "score": -1.536,
+     "score": -1.623,
      "tide_ft": 5.02,
      "tide_trend": "slack",
-     "wind_kt": 10.1
+     "wind_kt": 10.3
     },
     {
      "time": "2026-12-13T19:00:00Z",
-     "score": -2.536,
+     "score": -2.623,
      "tide_ft": 4.93,
      "tide_trend": "outgoing",
-     "wind_kt": 10.1
+     "wind_kt": 10.3
     },
     {
      "time": "2026-12-13T19:30:00Z",
-     "score": -1.77,
+     "score": -2.435,
      "tide_ft": 4.74,
      "tide_trend": "outgoing",
-     "wind_kt": 8.0
+     "wind_kt": 9.8
     },
     {
      "time": "2026-12-13T20:00:00Z",
-     "score": -1.77,
+     "score": -2.435,
      "tide_ft": 4.47,
      "tide_trend": "outgoing",
-     "wind_kt": 8.0
+     "wind_kt": 9.8
     },
     {
      "time": "2026-12-13T20:30:00Z",
-     "score": -1.394,
+     "score": -1.609,
      "tide_ft": 4.11,
      "tide_trend": "outgoing",
-     "wind_kt": 6.7
+     "wind_kt": 7.4
     },
     {
      "time": "2026-12-13T21:00:00Z",
-     "score": -1.394,
+     "score": -1.609,
      "tide_ft": 3.68,
      "tide_trend": "outgoing",
-     "wind_kt": 6.7
+     "wind_kt": 7.4
     },
     {
      "time": "2026-12-13T21:30:00Z",
-     "score": -1.859,
+     "score": -1.436,
      "tide_ft": 3.21,
      "tide_trend": "outgoing",
-     "wind_kt": 8.2
+     "wind_kt": 6.8
     },
     {
      "time": "2026-12-13T22:00:00Z",
-     "score": -1.859,
+     "score": -1.436,
      "tide_ft": 2.7,
      "tide_trend": "outgoing",
-     "wind_kt": 8.2
+     "wind_kt": 6.8
     },
     {
      "time": "2026-12-13T22:30:00Z",
-     "score": -2.3,
+     "score": -1.279,
      "tide_ft": 2.19,
      "tide_trend": "outgoing",
-     "wind_kt": 9.5
+     "wind_kt": 6.2
     },
     {
      "time": "2026-12-13T23:00:00Z",
-     "score": -2.3,
+     "score": -1.279,
      "tide_ft": 1.69,
      "tide_trend": "outgoing",
-     "wind_kt": 9.5
+     "wind_kt": 6.2
     }
    ],
    "shore_normal_deg": 315.0
@@ -1030,154 +960,140 @@
     {
      "label": "Plankton",
      "effect": "+",
-     "detail": "chlorophyll 0.0 µg/L at the pier"
+     "detail": "chlorophyll 0.2 µg/L at the pier"
     },
     {
      "label": "Model vs sensor",
      "effect": "~",
-     "detail": "wave proxy ~11 ft vs pier sensor ~25 ft (differ)"
+     "detail": "wave proxy ~11 ft vs pier sensor ~27 ft (differ)"
     },
     {
      "label": "Turbidity",
      "effect": "+",
-     "detail": "0.3 NTU at Scripps Pier (~25 ft)"
+     "detail": "0.3 NTU at Scripps Pier (~27 ft)"
     },
     {
      "label": "Tide",
-     "effect": "+",
-     "detail": "Incoming during the window"
+     "effect": "-",
+     "detail": "Outgoing during the window"
     },
     {
      "label": "Wind",
      "effect": "~",
-     "detail": "~8 kt"
+     "detail": "~7 kt"
     }
    ],
    "conditions": {
-    "hs_ft": 2.9,
-    "tp_s": 10.0,
-    "swell_dir_deg": 321.23492431640625,
+    "hs_ft": 2.8,
+    "tp_s": 12.30012321472168,
+    "swell_dir_deg": 321.59503173828125,
     "wave_source": "mop",
-    "orbital_ms": 0.613,
-    "wind_kt": 0.6,
-    "gust_kt": 2.9,
-    "wind_dir_deg": 116.0,
+    "orbital_ms": 0.61,
+    "wind_kt": 0.4,
+    "gust_kt": 2.1,
+    "wind_dir_deg": 120.0,
     "wind_onshore": false,
-    "tide_ft": 3.6,
+    "tide_ft": 4.2,
     "tide_trend": "incoming"
    },
    "hourly": [
     {
-     "time": "2026-12-13T15:30:00Z",
-     "score": -0.185,
-     "tide_ft": 4.01,
-     "tide_trend": "incoming",
-     "wind_kt": 7.7
-    },
-    {
-     "time": "2026-12-13T16:00:00Z",
-     "score": -0.185,
-     "tide_ft": 4.3,
-     "tide_trend": "incoming",
-     "wind_kt": 7.7
-    },
-    {
      "time": "2026-12-13T16:30:00Z",
-     "score": -0.097,
+     "score": -2.203,
      "tide_ft": 4.56,
      "tide_trend": "incoming",
-     "wind_kt": 7.4
+     "wind_kt": 12.7
     },
     {
      "time": "2026-12-13T17:00:00Z",
-     "score": -0.097,
+     "score": -2.203,
      "tide_ft": 4.78,
      "tide_trend": "incoming",
-     "wind_kt": 7.4
+     "wind_kt": 12.7
     },
     {
      "time": "2026-12-13T17:30:00Z",
-     "score": -0.763,
+     "score": -1.328,
      "tide_ft": 4.94,
      "tide_trend": "incoming",
-     "wind_kt": 9.4
+     "wind_kt": 10.8
     },
     {
      "time": "2026-12-13T18:00:00Z",
-     "score": -1.263,
+     "score": -1.828,
      "tide_ft": 5.02,
      "tide_trend": "slack",
-     "wind_kt": 9.4
+     "wind_kt": 10.8
     },
     {
      "time": "2026-12-13T18:30:00Z",
-     "score": -1.536,
+     "score": -1.623,
      "tide_ft": 5.02,
      "tide_trend": "slack",
-     "wind_kt": 10.1
+     "wind_kt": 10.3
     },
     {
      "time": "2026-12-13T19:00:00Z",
-     "score": -2.536,
+     "score": -2.623,
      "tide_ft": 4.93,
      "tide_trend": "outgoing",
-     "wind_kt": 10.1
+     "wind_kt": 10.3
     },
     {
      "time": "2026-12-13T19:30:00Z",
-     "score": -1.77,
+     "score": -2.435,
      "tide_ft": 4.74,
      "tide_trend": "outgoing",
-     "wind_kt": 8.0
+     "wind_kt": 9.8
     },
     {
      "time": "2026-12-13T20:00:00Z",
-     "score": -1.77,
+     "score": -2.435,
      "tide_ft": 4.47,
      "tide_trend": "outgoing",
-     "wind_kt": 8.0
+     "wind_kt": 9.8
     },
     {
      "time": "2026-12-13T20:30:00Z",
-     "score": -1.394,
+     "score": -1.609,
      "tide_ft": 4.11,
      "tide_trend": "outgoing",
-     "wind_kt": 6.7
+     "wind_kt": 7.4
     },
     {
      "time": "2026-12-13T21:00:00Z",
-     "score": -1.394,
+     "score": -1.609,
      "tide_ft": 3.68,
      "tide_trend": "outgoing",
-     "wind_kt": 6.7
+     "wind_kt": 7.4
     },
     {
      "time": "2026-12-13T21:30:00Z",
-     "score": -1.859,
+     "score": -1.436,
      "tide_ft": 3.21,
      "tide_trend": "outgoing",
-     "wind_kt": 8.2
+     "wind_kt": 6.8
     },
     {
      "time": "2026-12-13T22:00:00Z",
-     "score": -1.859,
+     "score": -1.436,
      "tide_ft": 2.7,
      "tide_trend": "outgoing",
-     "wind_kt": 8.2
+     "wind_kt": 6.8
     },
     {
      "time": "2026-12-13T22:30:00Z",
-     "score": -2.3,
+     "score": -1.279,
      "tide_ft": 2.19,
      "tide_trend": "outgoing",
-     "wind_kt": 9.5
+     "wind_kt": 6.2
     },
     {
      "time": "2026-12-13T23:00:00Z",
-     "score": -2.3,
+     "score": -1.279,
      "tide_ft": 1.69,
      "tide_trend": "outgoing",
-     "wind_kt": 9.5
+     "wind_kt": 6.2
     }
    ],
    "shore_normal_deg": 10.0
@@ -1222,17 +1138,17 @@
     {
      "label": "Plankton",
      "effect": "+",
-     "detail": "chlorophyll 0.0 µg/L at the pier"
+     "detail": "chlorophyll 0.2 µg/L at the pier"
     },
     {
      "label": "Model vs sensor",
-     "effect": "~",
-     "detail": "wave proxy ~40 ft vs pier sensor ~25 ft (differ)"
+     "effect": "+",
+     "detail": "wave proxy ~40 ft vs pier sensor ~27 ft (agree)"
     },
     {
      "label": "Turbidity",
      "effect": "+",
-     "detail": "0.3 NTU at Scripps Pier (~25 ft)"
+     "detail": "0.3 NTU at Scripps Pier (~27 ft)"
     },
     {
      "label": "Tide",
@@ -1242,134 +1158,120 @@
     {
      "label": "Wind",
      "effect": "~",
-     "detail": "~8 kt"
+     "detail": "~7 kt"
     }
    ],
    "conditions": {
     "hs_ft": 0.9,
     "tp_s": 10.0,
-    "swell_dir_deg": 335.73583984375,
+    "swell_dir_deg": 335.78338623046875,
     "wave_source": "mop",
     "orbital_ms": 0.167,
-    "wind_kt": 0.6,
-    "gust_kt": 2.9,
-    "wind_dir_deg": 116.0,
+    "wind_kt": 0.4,
+    "gust_kt": 2.1,
+    "wind_dir_deg": 120.0,
     "wind_onshore": false,
-    "tide_ft": 3.6,
+    "tide_ft": 4.2,
     "tide_trend": "incoming"
    },
    "hourly": [
     {
-     "time": "2026-12-13T15:30:00Z",
-     "score": -1.852,
-     "tide_ft": 4.01,
-     "tide_trend": "incoming",
-     "wind_kt": 7.7
-    },
-    {
-     "time": "2026-12-13T16:00:00Z",
-     "score": -1.852,
-     "tide_ft": 4.3,
-     "tide_trend": "incoming",
-     "wind_kt": 7.7
-    },
-    {
      "time": "2026-12-13T16:30:00Z",
-     "score": -1.714,
+     "score": -5.004,
      "tide_ft": 4.56,
      "tide_trend": "incoming",
-     "wind_kt": 7.4
+     "wind_kt": 12.7
     },
     {
      "time": "2026-12-13T17:00:00Z",
-     "score": -1.714,
+     "score": -5.004,
      "tide_ft": 4.78,
      "tide_trend": "incoming",
-     "wind_kt": 7.4
+     "wind_kt": 12.7
     },
     {
      "time": "2026-12-13T17:30:00Z",
-     "score": -2.755,
+     "score": -3.637,
      "tide_ft": 4.94,
      "tide_trend": "incoming",
-     "wind_kt": 9.4
+     "wind_kt": 10.8
     },
     {
      "time": "2026-12-13T18:00:00Z",
-     "score": -2.755,
+     "score": -3.637,
      "tide_ft": 5.02,
      "tide_trend": "slack",
-     "wind_kt": 9.4
+     "wind_kt": 10.8
     },
     {
      "time": "2026-12-13T18:30:00Z",
-     "score": -3.181,
+     "score": -3.317,
      "tide_ft": 5.02,
      "tide_trend": "slack",
-     "wind_kt": 10.1
+     "wind_kt": 10.3
     },
     {
      "time": "2026-12-13T19:00:00Z",
-     "score": -3.181,
+     "score": -3.317,
      "tide_ft": 4.93,
      "tide_trend": "outgoing",
-     "wind_kt": 10.1
+     "wind_kt": 10.3
     },
     {
      "time": "2026-12-13T19:30:00Z",
-     "score": -1.985,
+     "score": -3.023,
      "tide_ft": 4.74,
      "tide_trend": "outgoing",
-     "wind_kt": 8.0
+     "wind_kt": 9.8
     },
     {
      "time": "2026-12-13T20:00:00Z",
-     "score": -1.985,
+     "score": -3.023,
      "tide_ft": 4.47,
      "tide_trend": "outgoing",
-     "wind_kt": 8.0
+     "wind_kt": 9.8
     },
     {
      "time": "2026-12-13T20:30:00Z",
-     "score": -1.397,
+     "score": -1.732,
      "tide_ft": 4.11,
      "tide_trend": "outgoing",
-     "wind_kt": 6.7
+     "wind_kt": 7.4
     },
     {
      "time": "2026-12-13T21:00:00Z",
-     "score": -1.397,
+     "score": -1.732,
      "tide_ft": 3.68,
      "tide_trend": "outgoing",
-     "wind_kt": 6.7
+     "wind_kt": 7.4
     },
     {
      "time": "2026-12-13T21:30:00Z",
-     "score": -2.123,
+     "score": -1.463,
      "tide_ft": 3.21,
      "tide_trend": "outgoing",
-     "wind_kt": 8.2
+     "wind_kt": 6.8
     },
     {
      "time": "2026-12-13T22:00:00Z",
-     "score": -2.123,
+     "score": -1.463,
      "tide_ft": 2.7,
      "tide_trend": "outgoing",
-     "wind_kt": 8.2
+     "wind_kt": 6.8
     },
     {
      "time": "2026-12-13T22:30:00Z",
-     "score": -2.812,
+     "score": -1.217,
      "tide_ft": 2.19,
      "tide_trend": "outgoing",
-     "wind_kt": 9.5
+     "wind_kt": 6.2
     },
     {
      "time": "2026-12-13T23:00:00Z",
-     "score": -2.812,
+     "score": -1.217,
      "tide_ft": 1.69,
      "tide_trend": "outgoing",
-     "wind_kt": 9.5
+     "wind_kt": 6.2
     }
    ],
    "shore_normal_deg": 15.0
@@ -1383,8 +1285,8 @@
    "verdict": "no",
    "confidence": "high",
    "vis_ft": [
-    6,
-    13
+    7,
+    14
    ],
    "reason": "Waves ~3 ft, over 2 ft",
    "window": null,
@@ -1419,17 +1321,17 @@
     {
      "label": "Plankton",
      "effect": "+",
-     "detail": "chlorophyll 0.0 µg/L at the pier"
+     "detail": "chlorophyll 0.2 µg/L at the pier"
     },
     {
      "label": "Model vs sensor",
      "effect": "~",
-     "detail": "wave proxy ~3 ft vs pier sensor ~25 ft (differ)"
+     "detail": "wave proxy ~3 ft vs pier sensor ~27 ft (differ)"
     },
     {
      "label": "Turbidity",
      "effect": "+",
-     "detail": "0.3 NTU at Scripps Pier (~25 ft)"
+     "detail": "0.3 NTU at Scripps Pier (~27 ft)"
     },
     {
      "label": "Tide",
@@ -1445,128 +1347,114 @@
    "conditions": {
     "hs_ft": 3.4,
     "tp_s": 12.30012321472168,
-    "swell_dir_deg": 249.045654296875,
+    "swell_dir_deg": 249.62277221679688,
     "wave_source": "mop",
-    "orbital_ms": 1.045,
-    "wind_kt": 0.6,
-    "gust_kt": 2.9,
-    "wind_dir_deg": 116.0,
+    "orbital_ms": 1.04,
+    "wind_kt": 0.4,
+    "gust_kt": 2.1,
+    "wind_dir_deg": 120.0,
     "wind_onshore": false,
-    "tide_ft": 3.6,
+    "tide_ft": 4.2,
     "tide_trend": "incoming"
    },
    "hourly": [
     {
-     "time": "2026-12-13T15:30:00Z",
-     "score": -0.721,
-     "tide_ft": 4.01,
-     "tide_trend": "incoming",
-     "wind_kt": 3.3
-    },
-    {
-     "time": "2026-12-13T16:00:00Z",
-     "score": -0.721,
-     "tide_ft": 4.3,
-     "tide_trend": "incoming",
-     "wind_kt": 3.3
-    },
-    {
      "time": "2026-12-13T16:30:00Z",
-     "score": -1.884,
+     "score": -2.241,
      "tide_ft": 4.56,
      "tide_trend": "incoming",
-     "wind_kt": 8.3
+     "wind_kt": 9.3
     },
     {
      "time": "2026-12-13T17:00:00Z",
-     "score": -1.884,
+     "score": -2.241,
      "tide_ft": 4.78,
      "tide_trend": "incoming",
-     "wind_kt": 8.3
+     "wind_kt": 9.3
     },
     {
      "time": "2026-12-13T17:30:00Z",
-     "score": -1.697,
+     "score": -1.709,
      "tide_ft": 4.94,
      "tide_trend": "incoming",
-     "wind_kt": 7.7
+     "wind_kt": 7.8
     },
     {
      "time": "2026-12-13T18:00:00Z",
-     "score": -0.697,
+     "score": -0.709,
      "tide_ft": 5.02,
      "tide_trend": "slack",
-     "wind_kt": 7.7
+     "wind_kt": 7.8
     },
     {
      "time": "2026-12-13T18:30:00Z",
-     "score": -1.466,
+     "score": -1.559,
      "tide_ft": 5.02,
      "tide_trend": "slack",
-     "wind_kt": 9.9
+     "wind_kt": 10.1
     },
     {
      "time": "2026-12-13T19:00:00Z",
-     "score": -0.966,
+     "score": -1.059,
      "tide_ft": 4.93,
      "tide_trend": "outgoing",
-     "wind_kt": 9.9
+     "wind_kt": 10.1
     },
     {
      "time": "2026-12-13T19:30:00Z",
-     "score": -0.346,
+     "score": -1.147,
      "tide_ft": 4.74,
      "tide_trend": "outgoing",
-     "wind_kt": 8.2
+     "wind_kt": 10.4
     },
     {
      "time": "2026-12-13T20:00:00Z",
-     "score": -0.346,
+     "score": -1.147,
      "tide_ft": 4.47,
      "tide_trend": "outgoing",
-     "wind_kt": 8.2
+     "wind_kt": 10.4
     },
     {
      "time": "2026-12-13T20:30:00Z",
-     "score": -0.197,
+     "score": -0.852,
      "tide_ft": 4.11,
      "tide_trend": "outgoing",
-     "wind_kt": 7.7
+     "wind_kt": 9.6
     },
     {
      "time": "2026-12-13T21:00:00Z",
-     "score": -0.197,
+     "score": -0.852,
      "tide_ft": 3.68,
      "tide_trend": "outgoing",
-     "wind_kt": 7.7
+     "wind_kt": 9.6
     },
     {
      "time": "2026-12-13T21:30:00Z",
-     "score": -0.443,
+     "score": -0.227,
      "tide_ft": 3.21,
      "tide_trend": "outgoing",
-     "wind_kt": 8.5
+     "wind_kt": 7.8
     },
     {
      "time": "2026-12-13T22:00:00Z",
-     "score": -0.443,
+     "score": -0.227,
      "tide_ft": 2.7,
      "tide_trend": "outgoing",
-     "wind_kt": 8.5
+     "wind_kt": 7.8
     },
     {
      "time": "2026-12-13T22:30:00Z",
-     "score": -0.741,
+     "score": 0.101,
      "tide_ft": 2.19,
      "tide_trend": "outgoing",
-     "wind_kt": 9.3
+     "wind_kt": 6.7
     },
     {
      "time": "2026-12-13T23:00:00Z",
-     "score": -0.741,
+     "score": 0.101,
      "tide_ft": 1.69,
      "tide_trend": "outgoing",
-     "wind_kt": 9.3
+     "wind_kt": 6.7
     }
    ],
    "shore_normal_deg": 235.0
@@ -1616,7 +1504,7 @@
     {
      "label": "Plankton",
      "effect": "+",
-     "detail": "chlorophyll 0.0 µg/L at the pier"
+     "detail": "chlorophyll 0.2 µg/L at the pier"
     },
     {
      "label": "Tide",
@@ -1625,135 +1513,121 @@
     },
     {
      "label": "Wind",
-     "effect": "~",
-     "detail": "~7 kt"
+     "effect": "+",
+     "detail": "~5 kt"
     }
    ],
    "conditions": {
     "hs_ft": 3.7,
     "tp_s": 13.333333015441895,
-    "swell_dir_deg": 272.1727600097656,
+    "swell_dir_deg": 271.8929138183594,
     "wave_source": "mop",
-    "orbital_ms": 0.777,
-    "wind_kt": 0.6,
-    "gust_kt": 2.9,
-    "wind_dir_deg": 116.0,
+    "orbital_ms": 0.776,
+    "wind_kt": 0.4,
+    "gust_kt": 2.1,
+    "wind_dir_deg": 120.0,
     "wind_onshore": false,
-    "tide_ft": 3.6,
+    "tide_ft": 4.2,
     "tide_trend": "incoming"
    },
    "hourly": [
     {
-     "time": "2026-12-13T15:30:00Z",
-     "score": 0.92,
-     "tide_ft": 4.01,
-     "tide_trend": "incoming",
-     "wind_kt": 2.0
-    },
-    {
-     "time": "2026-12-13T16:00:00Z",
-     "score": 0.92,
-     "tide_ft": 4.3,
-     "tide_trend": "incoming",
-     "wind_kt": 2.0
-    },
-    {
      "time": "2026-12-13T16:30:00Z",
-     "score": 0.037,
+     "score": 0.816,
      "tide_ft": 4.56,
      "tide_trend": "incoming",
-     "wind_kt": 6.9
+     "wind_kt": 3.0
     },
     {
      "time": "2026-12-13T17:00:00Z",
-     "score": 0.037,
+     "score": 0.816,
      "tide_ft": 4.78,
      "tide_trend": "incoming",
-     "wind_kt": 6.9
+     "wind_kt": 3.0
     },
     {
      "time": "2026-12-13T17:30:00Z",
-     "score": -0.126,
+     "score": 0.561,
      "tide_ft": 4.94,
      "tide_trend": "incoming",
-     "wind_kt": 7.5
+     "wind_kt": 4.7
     },
     {
      "time": "2026-12-13T18:00:00Z",
-     "score": -0.626,
+     "score": 0.061,
      "tide_ft": 5.02,
      "tide_trend": "slack",
-     "wind_kt": 7.5
+     "wind_kt": 4.7
     },
     {
      "time": "2026-12-13T18:30:00Z",
-     "score": -1.3,
+     "score": -1.184,
      "tide_ft": 5.02,
      "tide_trend": "slack",
-     "wind_kt": 9.5
+     "wind_kt": 9.2
     },
     {
      "time": "2026-12-13T19:00:00Z",
-     "score": -2.3,
+     "score": -2.184,
      "tide_ft": 4.93,
      "tide_trend": "outgoing",
-     "wind_kt": 9.5
+     "wind_kt": 9.2
     },
     {
      "time": "2026-12-13T19:30:00Z",
-     "score": -2.512,
+     "score": -2.671,
      "tide_ft": 4.74,
      "tide_trend": "outgoing",
-     "wind_kt": 10.0
+     "wind_kt": 10.4
     },
     {
      "time": "2026-12-13T20:00:00Z",
-     "score": -2.512,
+     "score": -2.671,
      "tide_ft": 4.47,
      "tide_trend": "outgoing",
-     "wind_kt": 10.0
+     "wind_kt": 10.4
     },
     {
      "time": "2026-12-13T20:30:00Z",
-     "score": -2.278,
+     "score": -2.559,
      "tide_ft": 4.11,
      "tide_trend": "outgoing",
-     "wind_kt": 9.4
+     "wind_kt": 10.1
     },
     {
      "time": "2026-12-13T21:00:00Z",
-     "score": -2.278,
+     "score": -2.559,
      "tide_ft": 3.68,
      "tide_trend": "outgoing",
-     "wind_kt": 9.4
+     "wind_kt": 10.1
     },
     {
      "time": "2026-12-13T21:30:00Z",
-     "score": -2.712,
+     "score": -2.184,
      "tide_ft": 3.21,
      "tide_trend": "outgoing",
-     "wind_kt": 10.5
+     "wind_kt": 9.2
     },
     {
      "time": "2026-12-13T22:00:00Z",
-     "score": -2.712,
+     "score": -2.184,
      "tide_ft": 2.7,
      "tide_trend": "outgoing",
-     "wind_kt": 10.5
+     "wind_kt": 9.2
     },
     {
      "time": "2026-12-13T22:30:00Z",
-     "score": -2.412,
+     "score": -2.099,
      "tide_ft": 2.19,
      "tide_trend": "outgoing",
-     "wind_kt": 9.8
+     "wind_kt": 8.9
     },
     {
      "time": "2026-12-13T23:00:00Z",
-     "score": -2.412,
+     "score": -2.099,
      "tide_ft": 1.69,
      "tide_trend": "outgoing",
-     "wind_kt": 9.8
+     "wind_kt": 8.9
     }
    ],
    "shore_normal_deg": 265.0
@@ -1803,7 +1677,7 @@
     {
      "label": "Plankton",
      "effect": "+",
-     "detail": "chlorophyll 0.0 µg/L at the pier"
+     "detail": "chlorophyll 0.2 µg/L at the pier"
     },
     {
      "label": "Tide",
@@ -1813,134 +1687,120 @@
     {
      "label": "Wind",
      "effect": "+",
-     "detail": "~2 kt"
+     "detail": "~6 kt"
     }
    ],
    "conditions": {
     "hs_ft": 3.0,
     "tp_s": 14.285714149475098,
-    "swell_dir_deg": 259.20062255859375,
+    "swell_dir_deg": 259.75592041015625,
     "wave_source": "mop",
-    "orbital_ms": 0.962,
-    "wind_kt": 0.6,
-    "gust_kt": 2.9,
-    "wind_dir_deg": 116.0,
+    "orbital_ms": 0.955,
+    "wind_kt": 0.4,
+    "gust_kt": 2.1,
+    "wind_dir_deg": 120.0,
     "wind_onshore": false,
-    "tide_ft": 3.6,
+    "tide_ft": 4.2,
     "tide_trend": "incoming"
    },
    "hourly": [
     {
-     "time": "2026-12-13T15:30:00Z",
-     "score": -1.015,
-     "tide_ft": 4.01,
-     "tide_trend": "incoming",
-     "wind_kt": 5.1
-    },
-    {
-     "time": "2026-12-13T16:00:00Z",
-     "score": -1.015,
-     "tide_ft": 4.3,
-     "tide_trend": "incoming",
-     "wind_kt": 5.1
-    },
-    {
      "time": "2026-12-13T16:30:00Z",
-     "score": -1.673,
+     "score": -2.092,
      "tide_ft": 4.56,
      "tide_trend": "incoming",
-     "wind_kt": 7.7
+     "wind_kt": 8.9
     },
     {
      "time": "2026-12-13T17:00:00Z",
-     "score": -1.673,
+     "score": -2.092,
      "tide_ft": 4.78,
      "tide_trend": "incoming",
-     "wind_kt": 7.7
+     "wind_kt": 8.9
     },
     {
      "time": "2026-12-13T17:30:00Z",
-     "score": -1.563,
+     "score": -2.051,
      "tide_ft": 4.94,
      "tide_trend": "incoming",
-     "wind_kt": 7.3
+     "wind_kt": 8.8
     },
     {
      "time": "2026-12-13T18:00:00Z",
-     "score": -0.563,
+     "score": -1.051,
      "tide_ft": 5.02,
      "tide_trend": "slack",
-     "wind_kt": 7.3
+     "wind_kt": 8.8
     },
     {
      "time": "2026-12-13T18:30:00Z",
-     "score": 0.039,
+     "score": -0.721,
      "tide_ft": 5.02,
      "tide_trend": "slack",
-     "wind_kt": 4.8
+     "wind_kt": 7.8
     },
     {
      "time": "2026-12-13T19:00:00Z",
-     "score": 0.539,
+     "score": -0.221,
      "tide_ft": 4.93,
      "tide_trend": "outgoing",
-     "wind_kt": 4.8
+     "wind_kt": 7.8
     },
     {
      "time": "2026-12-13T19:30:00Z",
-     "score": 0.872,
+     "score": 0.83,
      "tide_ft": 4.74,
      "tide_trend": "outgoing",
-     "wind_kt": 2.5
+     "wind_kt": 2.9
     },
     {
      "time": "2026-12-13T20:00:00Z",
-     "score": 0.872,
+     "score": 0.83,
      "tide_ft": 4.47,
      "tide_trend": "outgoing",
-     "wind_kt": 2.5
+     "wind_kt": 2.9
     },
     {
      "time": "2026-12-13T20:30:00Z",
-     "score": 0.95,
+     "score": 0.231,
      "tide_ft": 4.11,
      "tide_trend": "outgoing",
-     "wind_kt": 1.6
+     "wind_kt": 6.2
     },
     {
      "time": "2026-12-13T21:00:00Z",
-     "score": 0.95,
+     "score": 0.231,
      "tide_ft": 3.68,
      "tide_trend": "outgoing",
-     "wind_kt": 1.6
+     "wind_kt": 6.2
     },
     {
      "time": "2026-12-13T21:30:00Z",
-     "score": -0.53,
+     "score": 0.399,
      "tide_ft": 3.21,
      "tide_trend": "outgoing",
-     "wind_kt": 8.7
+     "wind_kt": 5.5
     },
     {
      "time": "2026-12-13T22:00:00Z",
-     "score": -0.53,
+     "score": 0.399,
      "tide_ft": 2.7,
      "tide_trend": "outgoing",
-     "wind_kt": 8.7
+     "wind_kt": 5.5
     },
     {
      "time": "2026-12-13T22:30:00Z",
-     "score": -0.741,
+     "score": 0.992,
      "tide_ft": 2.19,
      "tide_trend": "outgoing",
-     "wind_kt": 9.3
+     "wind_kt": 0.6
     },
     {
      "time": "2026-12-13T23:00:00Z",
-     "score": -0.741,
+     "score": 0.992,
      "tide_ft": 1.69,
      "tide_trend": "outgoing",
-     "wind_kt": 9.3
+     "wind_kt": 0.6
     }
    ],
    "shore_normal_deg": 250.0
@@ -1990,7 +1850,7 @@
     {
      "label": "Plankton",
      "effect": "+",
-     "detail": "chlorophyll 0.0 µg/L at the pier"
+     "detail": "chlorophyll 0.2 µg/L at the pier"
     },
     {
      "label": "Tide",
@@ -2000,134 +1860,120 @@
     {
      "label": "Wind",
      "effect": "+",
-     "detail": "~2 kt"
+     "detail": "~6 kt"
     }
    ],
    "conditions": {
     "hs_ft": 2.9,
     "tp_s": 11.11111068725586,
-    "swell_dir_deg": 262.6600036621094,
+    "swell_dir_deg": 262.1163330078125,
     "wave_source": "mop",
-    "orbital_ms": 0.75,
-    "wind_kt": 0.6,
-    "gust_kt": 2.9,
-    "wind_dir_deg": 116.0,
+    "orbital_ms": 0.747,
+    "wind_kt": 0.4,
+    "gust_kt": 2.1,
+    "wind_dir_deg": 120.0,
     "wind_onshore": false,
-    "tide_ft": 3.6,
+    "tide_ft": 4.2,
     "tide_trend": "incoming"
    },
    "hourly": [
     {
-     "time": "2026-12-13T15:30:00Z",
-     "score": -1.015,
-     "tide_ft": 4.01,
-     "tide_trend": "incoming",
-     "wind_kt": 5.1
-    },
-    {
-     "time": "2026-12-13T16:00:00Z",
-     "score": -1.015,
-     "tide_ft": 4.3,
-     "tide_trend": "incoming",
-     "wind_kt": 5.1
-    },
-    {
      "time": "2026-12-13T16:30:00Z",
-     "score": -1.673,
+     "score": -2.092,
      "tide_ft": 4.56,
      "tide_trend": "incoming",
-     "wind_kt": 7.7
+     "wind_kt": 8.9
     },
     {
      "time": "2026-12-13T17:00:00Z",
-     "score": -1.673,
+     "score": -2.092,
      "tide_ft": 4.78,
      "tide_trend": "incoming",
-     "wind_kt": 7.7
+     "wind_kt": 8.9
     },
     {
      "time": "2026-12-13T17:30:00Z",
-     "score": -1.563,
+     "score": -2.051,
      "tide_ft": 4.94,
      "tide_trend": "incoming",
-     "wind_kt": 7.3
+     "wind_kt": 8.8
     },
     {
      "time": "2026-12-13T18:00:00Z",
-     "score": -0.563,
+     "score": -1.051,
      "tide_ft": 5.02,
      "tide_trend": "slack",
-     "wind_kt": 7.3
+     "wind_kt": 8.8
     },
     {
      "time": "2026-12-13T18:30:00Z",
-     "score": 0.039,
+     "score": -0.721,
      "tide_ft": 5.02,
      "tide_trend": "slack",
-     "wind_kt": 4.8
+     "wind_kt": 7.8
     },
     {
      "time": "2026-12-13T19:00:00Z",
-     "score": 0.539,
+     "score": -0.221,
      "tide_ft": 4.93,
      "tide_trend": "outgoing",
-     "wind_kt": 4.8
+     "wind_kt": 7.8
     },
     {
      "time": "2026-12-13T19:30:00Z",
-     "score": 0.872,
+     "score": 0.83,
      "tide_ft": 4.74,
      "tide_trend": "outgoing",
-     "wind_kt": 2.5
+     "wind_kt": 2.9
     },
     {
      "time": "2026-12-13T20:00:00Z",
-     "score": 0.872,
+     "score": 0.83,
      "tide_ft": 4.47,
      "tide_trend": "outgoing",
-     "wind_kt": 2.5
+     "wind_kt": 2.9
     },
     {
      "time": "2026-12-13T20:30:00Z",
-     "score": 0.95,
+     "score": 0.231,
      "tide_ft": 4.11,
      "tide_trend": "outgoing",
-     "wind_kt": 1.6
+     "wind_kt": 6.2
     },
     {
      "time": "2026-12-13T21:00:00Z",
-     "score": 0.95,
+     "score": 0.231,
      "tide_ft": 3.68,
      "tide_trend": "outgoing",
-     "wind_kt": 1.6
+     "wind_kt": 6.2
     },
     {
      "time": "2026-12-13T21:30:00Z",
-     "score": -0.53,
+     "score": 0.399,
      "tide_ft": 3.21,
      "tide_trend": "outgoing",
-     "wind_kt": 8.7
+     "wind_kt": 5.5
     },
     {
      "time": "2026-12-13T22:00:00Z",
-     "score": -0.53,
+     "score": 0.399,
      "tide_ft": 2.7,
      "tide_trend": "outgoing",
-     "wind_kt": 8.7
+     "wind_kt": 5.5
     },
     {
      "time": "2026-12-13T22:30:00Z",
-     "score": -0.741,
+     "score": 0.992,
      "tide_ft": 2.19,
      "tide_trend": "outgoing",
-     "wind_kt": 9.3
+     "wind_kt": 0.6
     },
     {
      "time": "2026-12-13T23:00:00Z",
-     "score": -0.741,
+     "score": 0.992,
      "tide_ft": 1.69,
      "tide_trend": "outgoing",
-     "wind_kt": 9.3
+     "wind_kt": 0.6
     }
    ],
    "shore_normal_deg": 253.0
@@ -2172,12 +2018,12 @@
     {
      "label": "Swell",
      "effect": "-",
-     "detail": "near-bottom motion 0.72 m/s"
+     "detail": "near-bottom motion 0.71 m/s"
     },
     {
      "label": "Plankton",
      "effect": "+",
-     "detail": "chlorophyll 0.0 µg/L at the pier"
+     "detail": "chlorophyll 0.2 µg/L at the pier"
     },
     {
      "label": "Tide",
@@ -2187,50 +2033,36 @@
     {
      "label": "Wind",
      "effect": "+",
-     "detail": "~2 kt"
+     "detail": "~5 kt"
     }
    ],
    "conditions": {
     "hs_ft": 2.8,
-    "tp_s": 11.11111068725586,
-    "swell_dir_deg": 253.4229278564453,
+    "tp_s": 12.30012321472168,
+    "swell_dir_deg": 244.0177001953125,
     "wave_source": "mop",
-    "orbital_ms": 0.717,
-    "wind_kt": 0.6,
-    "gust_kt": 2.9,
-    "wind_dir_deg": 116.0,
+    "orbital_ms": 0.714,
+    "wind_kt": 0.4,
+    "gust_kt": 2.1,
+    "wind_dir_deg": 120.0,
     "wind_onshore": false,
-    "tide_ft": 3.6,
+    "tide_ft": 4.2,
     "tide_trend": "incoming"
    },
    "hourly": [
     {
-     "time": "2026-12-13T15:30:00Z",
-     "score": -1.011,
-     "tide_ft": 4.01,
-     "tide_trend": "incoming",
-     "wind_kt": 5.1
-    },
-    {
-     "time": "2026-12-13T16:00:00Z",
-     "score": -1.011,
-     "tide_ft": 4.3,
-     "tide_trend": "incoming",
-     "wind_kt": 5.1
-    },
-    {
      "time": "2026-12-13T16:30:00Z",
-     "score": -0.976,
+     "score": -1.264,
      "tide_ft": 4.56,
      "tide_trend": "incoming",
-     "wind_kt": 4.9
+     "wind_kt": 6.2
     },
     {
      "time": "2026-12-13T17:00:00Z",
-     "score": -0.976,
+     "score": -1.264,
      "tide_ft": 4.78,
      "tide_trend": "incoming",
-     "wind_kt": 4.9
+     "wind_kt": 6.2
     },
     {
      "time": "2026-12-13T17:30:00Z",
@@ -2248,17 +2080,17 @@
     },
     {
      "time": "2026-12-13T18:30:00Z",
-     "score": 0.028,
+     "score": -0.226,
      "tide_ft": 5.02,
      "tide_trend": "slack",
-     "wind_kt": 4.9
+     "wind_kt": 6.0
     },
     {
      "time": "2026-12-13T19:00:00Z",
-     "score": 0.528,
+     "score": 0.274,
      "tide_ft": 4.93,
      "tide_trend": "outgoing",
-     "wind_kt": 4.9
+     "wind_kt": 6.0
     },
     {
      "time": "2026-12-13T19:30:00Z",
@@ -2276,45 +2108,45 @@
     },
     {
      "time": "2026-12-13T20:30:00Z",
-     "score": 0.962,
+     "score": 0.565,
      "tide_ft": 4.11,
      "tide_trend": "outgoing",
-     "wind_kt": 1.4
+     "wind_kt": 4.7
     },
     {
      "time": "2026-12-13T21:00:00Z",
-     "score": 0.962,
+     "score": 0.565,
      "tide_ft": 3.68,
+     "tide_trend": "outgoing",
+     "wind_kt": 4.7
+    },
+    {
+     "time": "2026-12-13T21:30:00Z",
+     "score": 0.52,
+     "tide_ft": 3.21,
+     "tide_trend": "outgoing",
+     "wind_kt": 4.9
+    },
+    {
+     "time": "2026-12-13T22:00:00Z",
+     "score": 0.52,
+     "tide_ft": 2.7,
+     "tide_trend": "outgoing",
+     "wind_kt": 4.9
+    },
+    {
+     "time": "2026-12-13T22:30:00Z",
+     "score": 0.96,
+     "tide_ft": 2.19,
      "tide_trend": "outgoing",
      "wind_kt": 1.4
     },
     {
-     "time": "2026-12-13T21:30:00Z",
-     "score": -0.295,
-     "tide_ft": 3.21,
-     "tide_trend": "outgoing",
-     "wind_kt": 8.0
-    },
-    {
-     "time": "2026-12-13T22:00:00Z",
-     "score": -0.295,
-     "tide_ft": 2.7,
-     "tide_trend": "outgoing",
-     "wind_kt": 8.0
-    },
-    {
-     "time": "2026-12-13T22:30:00Z",
-     "score": -0.503,
-     "tide_ft": 2.19,
-     "tide_trend": "outgoing",
-     "wind_kt": 8.7
-    },
-    {
      "time": "2026-12-13T23:00:00Z",
-     "score": -0.503,
+     "score": 0.96,
      "tide_ft": 1.69,
      "tide_trend": "outgoing",
-     "wind_kt": 8.7
+     "wind_kt": 1.4
     }
    ],
    "shore_normal_deg": 220.0
@@ -2324,11 +2156,11 @@
   "date": "2026-12-13",
   "sunrise": "2026-12-13T14:43:14.334413Z",
   "sunset": "2026-12-14T00:43:24.485877Z",
-  "water_temp_f": 70.2,
+  "water_temp_f": 70.0,
   "water_temp_source": "sccoos",
   "wetsuit": "3/2 mm shorty or springsuit",
-  "turbidity_ntu": 0.32499999999999996,
-  "chlorophyll_ug_l": 0.02,
+  "turbidity_ntu": 0.3,
+  "chlorophyll_ug_l": 0.18,
   "alerts": [],
   "surf_forecast": "Surf 3–5 ft · high rip current risk",
   "tide_curve": [
@@ -2564,8 +2396,8 @@
    "label": "Tide predictions (NOAA 9410230)",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
-   "valid_at": "2026-12-13T15:02:31.409785Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
+   "valid_at": "2026-12-13T16:02:42.733961Z",
    "error": null
   },
   {
@@ -2573,8 +2405,8 @@
    "label": "Pier wind (NOAA 9410230)",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
-   "valid_at": "2026-12-13T14:54:00Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
+   "valid_at": "2026-12-13T15:54:00Z",
    "error": null
   },
   {
@@ -2582,8 +2414,8 @@
    "label": "Water temperature",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
-   "valid_at": "2026-12-13T14:52:00Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
+   "valid_at": "2026-12-13T15:52:00Z",
    "error": null
   },
   {
@@ -2591,8 +2423,8 @@
    "label": "Chlorophyll (SCCOOS pier)",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
-   "valid_at": "2026-12-13T14:52:00Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
+   "valid_at": "2026-12-13T15:52:00Z",
    "error": null
   },
   {
@@ -2600,8 +2432,8 @@
    "label": "Turbidity (SCCOOS pier)",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
-   "valid_at": "2026-12-13T14:44:00Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
+   "valid_at": "2026-12-13T15:48:00Z",
    "error": null
   },
   {
@@ -2609,8 +2441,8 @@
    "label": "NWS alerts",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
-   "valid_at": "2026-12-13T15:02:31.409785Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
+   "valid_at": "2026-12-13T16:02:42.733961Z",
    "error": null
   },
   {
@@ -2618,7 +2450,7 @@
    "label": "NWS surf zone forecast",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
    "valid_at": "2026-12-13T08:15:00Z",
    "error": null
   },
@@ -2627,8 +2459,8 @@
    "label": "Waves (mop) · la-jolla-cove",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
-   "valid_at": "2026-12-13T13:00:00Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
+   "valid_at": "2026-12-13T14:00:00Z",
    "error": null
   },
   {
@@ -2636,8 +2468,8 @@
    "label": "Waves (mop) · marine-room",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
-   "valid_at": "2026-12-13T13:00:00Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
+   "valid_at": "2026-12-13T14:00:00Z",
    "error": null
   },
   {
@@ -2645,8 +2477,8 @@
    "label": "Waves (mop) · shell-beach",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
-   "valid_at": "2026-12-13T13:00:00Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
+   "valid_at": "2026-12-13T14:00:00Z",
    "error": null
   },
   {
@@ -2654,8 +2486,8 @@
    "label": "Waves (mop) · goldfish-point",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
-   "valid_at": "2026-12-13T13:00:00Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
+   "valid_at": "2026-12-13T14:00:00Z",
    "error": null
   },
   {
@@ -2663,8 +2495,8 @@
    "label": "Waves (mop) · sea-caves",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
-   "valid_at": "2026-12-13T13:00:00Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
+   "valid_at": "2026-12-13T14:00:00Z",
    "error": null
   },
   {
@@ -2672,8 +2504,8 @@
    "label": "Waves (mop) · turtle-town",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
-   "valid_at": "2026-12-13T13:00:00Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
+   "valid_at": "2026-12-13T14:00:00Z",
    "error": null
   },
   {
@@ -2681,8 +2513,8 @@
    "label": "Waves (mop) · bird-rock",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
-   "valid_at": "2026-12-13T13:00:00Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
+   "valid_at": "2026-12-13T14:00:00Z",
    "error": null
   },
   {
@@ -2690,8 +2522,8 @@
    "label": "Waves (mop) · sunset-cliffs",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
-   "valid_at": "2026-12-13T13:00:00Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
+   "valid_at": "2026-12-13T14:00:00Z",
    "error": null
   },
   {
@@ -2699,8 +2531,8 @@
    "label": "Waves (mop) · mission-point",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
-   "valid_at": "2026-12-13T13:00:00Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
+   "valid_at": "2026-12-13T14:00:00Z",
    "error": null
   },
   {
@@ -2708,8 +2540,8 @@
    "label": "Waves (mop) · tide-beach",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
-   "valid_at": "2026-12-13T13:00:00Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
+   "valid_at": "2026-12-13T14:00:00Z",
    "error": null
   },
   {
@@ -2717,8 +2549,8 @@
    "label": "Waves (mop) · cardiff-reef",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
-   "valid_at": "2026-12-13T13:00:00Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
+   "valid_at": "2026-12-13T14:00:00Z",
    "error": null
   },
   {
@@ -2726,8 +2558,8 @@
    "label": "Waves (mop) · swamis",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
-   "valid_at": "2026-12-13T13:00:00Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
+   "valid_at": "2026-12-13T14:00:00Z",
    "error": null
   },
   {
@@ -2735,8 +2567,8 @@
    "label": "Wind forecast (Open-Meteo) · la-jolla-cove",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
-   "valid_at": "2026-12-13T15:02:31.409785Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
+   "valid_at": "2026-12-13T16:02:42.733961Z",
    "error": null
   },
   {
@@ -2744,8 +2576,8 @@
    "label": "Wind forecast (Open-Meteo) · marine-room",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
-   "valid_at": "2026-12-13T15:02:31.409785Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
+   "valid_at": "2026-12-13T16:02:42.733961Z",
    "error": null
   },
   {
@@ -2753,8 +2585,8 @@
    "label": "Wind forecast (Open-Meteo) · shell-beach",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
-   "valid_at": "2026-12-13T15:02:31.409785Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
+   "valid_at": "2026-12-13T16:02:42.733961Z",
    "error": null
   },
   {
@@ -2762,8 +2594,8 @@
    "label": "Wind forecast (Open-Meteo) · goldfish-point",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
-   "valid_at": "2026-12-13T15:02:31.409785Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
+   "valid_at": "2026-12-13T16:02:42.733961Z",
    "error": null
   },
   {
@@ -2771,8 +2603,8 @@
    "label": "Wind forecast (Open-Meteo) · sea-caves",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
-   "valid_at": "2026-12-13T15:02:31.409785Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
+   "valid_at": "2026-12-13T16:02:42.733961Z",
    "error": null
   },
   {
@@ -2780,8 +2612,8 @@
    "label": "Wind forecast (Open-Meteo) · turtle-town",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
-   "valid_at": "2026-12-13T15:02:31.409785Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
+   "valid_at": "2026-12-13T16:02:42.733961Z",
    "error": null
   },
   {
@@ -2789,8 +2621,8 @@
    "label": "Wind forecast (Open-Meteo) · bird-rock",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
-   "valid_at": "2026-12-13T15:02:31.409785Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
+   "valid_at": "2026-12-13T16:02:42.733961Z",
    "error": null
   },
   {
@@ -2798,8 +2630,8 @@
    "label": "Wind forecast (Open-Meteo) · sunset-cliffs",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
-   "valid_at": "2026-12-13T15:02:31.409785Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
+   "valid_at": "2026-12-13T16:02:42.733961Z",
    "error": null
   },
   {
@@ -2807,8 +2639,8 @@
    "label": "Wind forecast (Open-Meteo) · mission-point",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
-   "valid_at": "2026-12-13T15:02:31.409785Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
+   "valid_at": "2026-12-13T16:02:42.733961Z",
    "error": null
   },
   {
@@ -2816,8 +2648,8 @@
    "label": "Wind forecast (Open-Meteo) · tide-beach",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
-   "valid_at": "2026-12-13T15:02:31.409785Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
+   "valid_at": "2026-12-13T16:02:42.733961Z",
    "error": null
   },
   {
@@ -2825,8 +2657,8 @@
    "label": "Wind forecast (Open-Meteo) · cardiff-reef",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
-   "valid_at": "2026-12-13T15:02:31.409785Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
+   "valid_at": "2026-12-13T16:02:42.733961Z",
    "error": null
   },
   {
@@ -2834,8 +2666,8 @@
    "label": "Wind forecast (Open-Meteo) · swamis",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
-   "valid_at": "2026-12-13T15:02:31.409785Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
+   "valid_at": "2026-12-13T16:02:42.733961Z",
    "error": null
   },
   {
@@ -2843,8 +2675,8 @@
    "label": "Rain (Open-Meteo) · la-jolla-cove",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
-   "valid_at": "2026-12-13T15:02:31.409785Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
+   "valid_at": "2026-12-13T16:02:42.733961Z",
    "error": null
   },
   {
@@ -2852,8 +2684,8 @@
    "label": "Rain (Open-Meteo) · marine-room",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
-   "valid_at": "2026-12-13T15:02:31.409785Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
+   "valid_at": "2026-12-13T16:02:42.733961Z",
    "error": null
   },
   {
@@ -2861,8 +2693,8 @@
    "label": "Rain (Open-Meteo) · shell-beach",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
-   "valid_at": "2026-12-13T15:02:31.409785Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
+   "valid_at": "2026-12-13T16:02:42.733961Z",
    "error": null
   },
   {
@@ -2870,8 +2702,8 @@
    "label": "Rain (Open-Meteo) · goldfish-point",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
-   "valid_at": "2026-12-13T15:02:31.409785Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
+   "valid_at": "2026-12-13T16:02:42.733961Z",
    "error": null
   },
   {
@@ -2879,8 +2711,8 @@
    "label": "Rain (Open-Meteo) · sea-caves",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
-   "valid_at": "2026-12-13T15:02:31.409785Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
+   "valid_at": "2026-12-13T16:02:42.733961Z",
    "error": null
   },
   {
@@ -2888,8 +2720,8 @@
    "label": "Rain (Open-Meteo) · turtle-town",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
-   "valid_at": "2026-12-13T15:02:31.409785Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
+   "valid_at": "2026-12-13T16:02:42.733961Z",
    "error": null
   },
   {
@@ -2897,8 +2729,8 @@
    "label": "Rain (Open-Meteo) · bird-rock",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
-   "valid_at": "2026-12-13T15:02:31.409785Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
+   "valid_at": "2026-12-13T16:02:42.733961Z",
    "error": null
   },
   {
@@ -2906,8 +2738,8 @@
    "label": "Rain (Open-Meteo) · sunset-cliffs",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
-   "valid_at": "2026-12-13T15:02:31.409785Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
+   "valid_at": "2026-12-13T16:02:42.733961Z",
    "error": null
   },
   {
@@ -2915,8 +2747,8 @@
    "label": "Rain (Open-Meteo) · mission-point",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
-   "valid_at": "2026-12-13T15:02:31.409785Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
+   "valid_at": "2026-12-13T16:02:42.733961Z",
    "error": null
   },
   {
@@ -2924,8 +2756,8 @@
    "label": "Rain (Open-Meteo) · tide-beach",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
-   "valid_at": "2026-12-13T15:02:31.409785Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
+   "valid_at": "2026-12-13T16:02:42.733961Z",
    "error": null
   },
   {
@@ -2933,8 +2765,8 @@
    "label": "Rain (Open-Meteo) · cardiff-reef",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
-   "valid_at": "2026-12-13T15:02:31.409785Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
+   "valid_at": "2026-12-13T16:02:42.733961Z",
    "error": null
   },
   {
@@ -2942,8 +2774,8 @@
    "label": "Rain (Open-Meteo) · swamis",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
-   "valid_at": "2026-12-13T15:02:31.409785Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
+   "valid_at": "2026-12-13T16:02:42.733961Z",
    "error": null
   },
   {
@@ -2951,8 +2783,8 @@
    "label": "Water quality · la-jolla-cove",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
-   "valid_at": "2026-12-13T15:02:31.409785Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
+   "valid_at": "2026-12-13T16:02:42.733961Z",
    "error": null
   },
   {
@@ -2960,8 +2792,8 @@
    "label": "Water quality · marine-room",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
-   "valid_at": "2026-12-13T15:02:31.409785Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
+   "valid_at": "2026-12-13T16:02:42.733961Z",
    "error": null
   },
   {
@@ -2969,8 +2801,8 @@
    "label": "Water quality · shell-beach",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
-   "valid_at": "2026-12-13T15:02:31.409785Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
+   "valid_at": "2026-12-13T16:02:42.733961Z",
    "error": null
   },
   {
@@ -2978,8 +2810,8 @@
    "label": "Water quality · goldfish-point",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
-   "valid_at": "2026-12-13T15:02:31.409785Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
+   "valid_at": "2026-12-13T16:02:42.733961Z",
    "error": null
   },
   {
@@ -2987,8 +2819,8 @@
    "label": "Water quality · sea-caves",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
-   "valid_at": "2026-12-13T15:02:31.409785Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
+   "valid_at": "2026-12-13T16:02:42.733961Z",
    "error": null
   },
   {
@@ -2996,8 +2828,8 @@
    "label": "Water quality · turtle-town",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
-   "valid_at": "2026-12-13T15:02:31.409785Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
+   "valid_at": "2026-12-13T16:02:42.733961Z",
    "error": null
   },
   {
@@ -3005,8 +2837,8 @@
    "label": "Water quality · bird-rock",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
-   "valid_at": "2026-12-13T15:02:31.409785Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
+   "valid_at": "2026-12-13T16:02:42.733961Z",
    "error": null
   },
   {
@@ -3014,8 +2846,8 @@
    "label": "Water quality · sunset-cliffs",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
-   "valid_at": "2026-12-13T15:02:31.409785Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
+   "valid_at": "2026-12-13T16:02:42.733961Z",
    "error": null
   },
   {
@@ -3023,8 +2855,8 @@
    "label": "Water quality · mission-point",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
-   "valid_at": "2026-12-13T15:02:31.409785Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
+   "valid_at": "2026-12-13T16:02:42.733961Z",
    "error": null
   },
   {
@@ -3032,8 +2864,8 @@
    "label": "Water quality · tide-beach",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
-   "valid_at": "2026-12-13T15:02:31.409785Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
+   "valid_at": "2026-12-13T16:02:42.733961Z",
    "error": null
   },
   {
@@ -3041,8 +2873,8 @@
    "label": "Water quality · cardiff-reef",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
-   "valid_at": "2026-12-13T15:02:31.409785Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
+   "valid_at": "2026-12-13T16:02:42.733961Z",
    "error": null
   },
   {
@@ -3050,8 +2882,8 @@
    "label": "Water quality · swamis",
    "ok": true,
    "stale": false,
-   "fetched_at": "2026-12-13T15:02:31.409785Z",
-   "valid_at": "2026-12-13T15:02:31.409785Z",
+   "fetched_at": "2026-12-13T16:02:42.733961Z",
+   "valid_at": "2026-12-13T16:02:42.733961Z",
    "error": null
   }
  ],
